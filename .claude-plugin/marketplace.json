@@ -2,10 +2,10 @@
   "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
   "name": "youtube-agent-skill",
   "description": "The YouTube agent skill pack for Claude",
-  "owner": { "name": "Jake Schincariol", "url": "https://opusjake.ai" },
+  "owner": { "name": "Shivam Tiwari", "url": "https://youtube.com/@shivamjibhaktiras?si=m0o6WKH_Na9itqvu" },
   "plugins": [
     {
-      "name": "youtube-agent",
+      "name": "Jarvis",
       "description": "Eleven Claude skills that run a YouTube channel, including a scored hook panel, a title and thumbnail linter, an edit decision list, a retention reader and a virality engine.",
       "source": "./",
       "category": "productivity",
